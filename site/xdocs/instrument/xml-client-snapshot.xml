@@ -41,9 +41,10 @@ limitations under the License.
                 For example, to request the <b>instrument-manager.memory.maximum_1000_600</b>
                 Instrument Sample Snapshot, the following URL can be used.  Note that
                 this assumes that such a sample lease has been granted for the specified
-                sample.
+                sample.  (The <b>compact</b> flag is being set because some browsers have
+                a difficult time rendering large XML files quickly.)
             </p>
-            <source><a href="http://localhost:15080/sample.xml?name=instrument-manager.memory.maximum_1000_600">http://localhost:15080/sample.xml?name=instrument-manager.memory.maximum_1000_600</a></source>
+            <source><a href="http://localhost:15080/snapshot.xml?name=instrument-manager.memory.maximum_1000_600&amp;compact=true">http://localhost:15080/snapshot.xml?name=instrument-manager.memory.maximum_1000_600&amp;compact=true</a></source>
             <subsection name="Parameters">
                 <table>
                     <tr>
@@ -68,10 +69,10 @@ limitations under the License.
                         <td>long</td>
                         <td>
                             Used to specify a base reference time of the data points included
-                            in the snaphots.
+                            in the snapshots.
                             <p/>
                             When requesting a snapshot of an Instrument Sample for the first
-                            time, this parameter should be ommitted or set to 0.
+                            time, this parameter should be omitted or set to 0.
                             <p/>
                             However on subsequent requests, this can be set to the value of
                             the <b>time</b> attribute of the previous request.   By doing so,
@@ -286,9 +287,9 @@ limitations under the License.
                     <tr>
                         <td><b>value</b></td>
                         <td>
-                            If the <b>compact</b> parameter was set to "false" or ommitted
+                            If the <b>compact</b> parameter was set to "false" or omitted
                             then the each individual data point in the snapshot will be
-                            represended by a single <b>value</b> child element.
+                            represented by a single <b>value</b> child element.
                             <p/>
                             Attributes:
                             <table>
