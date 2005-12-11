@@ -26,7 +26,7 @@
   <artifactId>excalibur-fortress</artifactId>
   <version>1.0</version>
   <inceptionYear>2003</inceptionYear>
-  <name>Excalibur Components</name>
+  <name>Excalibur Fortress</name>
   <packaging>pom</packaging>
   <modules>
     <module>container-api</module>
@@ -34,6 +34,8 @@
     <module>meta</module>
     <module>platform</module>
     <module>examples</module>
+    <module>testcase</module>
+    <module>migration</module>
   </modules>
   <scm>
     <connection>
